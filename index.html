@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Gemini API в браузере</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2em; background-color: #f4f4f9; color: #333; }
+    h1 { color: #4a4a4a; }
+    #controls { margin-bottom: 1em; }
+    button {
+      padding: 10px 15px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      background-color: #007bff;
+      color: white;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+    button:disabled {
+      background-color: #cccccc;
+      cursor: not-allowed;
+    }
+    button:hover:not(:disabled) {
+      background-color: #0056b3;
+    }
+    #result {
+      white-space: pre-wrap;
+      border: 1px solid #ccc;
+      padding: 1em;
+      margin-top: 1em;
+      min-height: 150px;
+      background-color: white;
+      border-radius: 5px;
+      line-height: 1.6;
+    }
+    #loading {
+      display: none;
+      margin-top: 1em;
+    }
+  </style>
+</head>
+<body>
+  <h1>Запрос к Gemini API из браузера</h1>
+  <div id="controls">
+    <button id="generateButton">Сгенерировать стихотворение</button>
+    <p id="loading">Загрузка...</p>
+  </div>
+  <h2>Ответ:</h2>
+  <div id="result"></div>
+
+  <!-- Наш скрипт, который будет импортировать SDK и выполнять логику -->
+  <script type="module" src="browser.js"></script>
+</body>
+</html>
